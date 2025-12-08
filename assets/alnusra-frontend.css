@@ -1,0 +1,36 @@
+/**
+ * Alnusramart Helper - Frontend Styles
+ *
+ * @package Alnusramart_Helper
+ */
+
+/* Add your custom frontend styles here */
+.site-header .custom-logo-link img {
+	height: 60px !important;
+}
+
+.woocommerce-checkout .woocommerce-additional-fields,
+.woocommerce-privacy-policy-text,
+#ship-to-different-address {
+	display: none;
+}
+
+.woocommerce-form-coupon-toggle {
+	border: 2px solid #efefef;
+	padding: 15px 0 0 15px;
+	border-radius: 4px
+}
+
+/* Always show coupon form - no click required */
+.woocommerce-checkout form.checkout_coupon {
+	display: block !important;
+}
+
+/* Optional: Hide the "Click here to enter your code" toggle link */
+.woocommerce-form-coupon-toggle .showcoupon {
+	display: none;
+}
+
+.checkout_coupon {
+	margin-top: 0;
+}

@@ -38,3 +38,19 @@ function alnusramart_change_place_order_button_text() {
 }
 
 add_filter( 'woocommerce_order_button_text', 'alnusramart_change_place_order_button_text' );
+
+/**
+ * Enqueue frontend styles
+ * Priority 999 ensures the CSS loads after all theme styles
+ */
+function alnusramart_enqueue_frontend_styles() {
+	wp_enqueue_style(
+		'alnusramart-helper-frontend',
+		plugin_dir_url( __FILE__ ) . 'assets/alnusra-frontend.css',
+		array(),
+		'1.0',
+		'all'
+	);
+}
+
+add_action( 'wp_enqueue_scripts', 'alnusramart_enqueue_frontend_styles', 25 );
